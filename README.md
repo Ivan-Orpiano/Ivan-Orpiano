@@ -9,7 +9,7 @@ I care about **shipping**, not demos: clean architecture, real error handling, t
 ```python
 class Ivan:
     role      = "AI Automation Engineer"
-    stack     = ["Python", "FastAPI", "React/TS", "n8n", "OpenAI", "Postgres+pgvector"]
+    stack     = ["Python", "FastAPI", "React/TS", "n8n", "OpenAI", "PostgreSQL"]
     building  = "AI agents & RAG systems that replace manual work"
     obsession = "If a task repeats often enough, it deserves to be automated."
 
