@@ -1,86 +1,38 @@
-<!-- ═══════════════════════════════  ABOUT  ════════════════════════════════ -->
-
 ## &nbsp;⟶&nbsp; About
 
-I'm a **Computer Science graduate** and **AI Automation Engineer** based in the Philippines. I design intelligent workflows and ship **production-grade AI applications** — RAG pipelines, autonomous agents, and end-to-end automation — that turn slow, manual, error-prone processes into systems that just run.
+I'm a **Computer Science graduate** and aspiring **Java Software Engineer** based in the Philippines. I build modern full-stack applications using **Java, Spring Boot, React.js, and MySQL**, with a focus on clean code, REST APIs, database design, and maintainable software.
 
-I care about **shipping**, not demos: clean architecture, real error handling, tests that pass, and zero-placeholder code that's ready for production.
-
-```python
-class Ivan:
-    role      = "AI Automation Engineer"
-    stack     = ["Python", "FastAPI", "React/TS", "n8n", "OpenAI", "PostgreSQL"]
-    building  = "AI agents & RAG systems that replace manual work"
-    obsession = "If a task repeats often enough, it deserves to be automated."
-
-    def value(self) -> str:
-        return "I take messy, human-heavy processes → and make them run themselves."
+```java
+class Ivan {
+    String role = "Java Software Engineer";
+    String[] stack = {"Java", "Spring Boot", "React.js", "MySQL"};
+    String focus = "Building clean, scalable, and reliable software";
+}
 ```
 
 <br/>
 
-<!-- ═══════════════════════════════  STACK  ══════════════════════════════════ -->
-
 ## &nbsp;⟶&nbsp; Tech Stack
 
-<table>
-<tr>
-<td valign="top" width="33%">
-
-**AI & Automation**
-
-![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=flat-square&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=flat-square&logo=zapier&logoColor=white)
-
-
-</td>
-<td valign="top" width="33%">
-
-**Backend & Data**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG_%2F_Vector_DB-4F46E5?style=flat-square&logoColor=white)
-
-</td>
-<td valign="top" width="33%">
-
-**Frontend & DevOps**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-</td>
-</tr>
-</table>
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 <br/>
-
-<!-- ═══════════════════════════════  STATS  ═════════════════════════════════ -->
-
-<br/>
-
-<!-- ═══════════════════════════════  CONNECT  ════════════════════════════════ -->
 
 ## &nbsp;⟶&nbsp; Let's Build Something
 
 <div align="center">
 
-I'm open to **AI automation, AI Engineering, and Back-end** roles — and interesting collaborations.
+Open to opportunities in **Java Software Engineering**, **Backend Development**, and **Full-Stack Development**.
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-iorpiano.site-7C3AED?style=for-the-badge&labelColor=1e1b4b)](https://iorpiano.site)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ivanorpiano-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e1b4b)](https://www.linkedin.com/in/ivanorpiano/)
-[![Email](https://img.shields.io/badge/Email-ivanritchelorpiano-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e1b4b)](mailto:ivanritchelorpiano@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-softaivan-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1e1b4b)](https://instagram.com/softaivan/)
+**Java • Spring Boot • React.js • MySQL**
 
-<br/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-iorpiano.site-7C3AED?style=for-the-badge)](https://iorpiano.site)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ivanorpiano-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ivanorpiano/)
 
+</div>
