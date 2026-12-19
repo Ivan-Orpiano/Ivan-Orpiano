@@ -4,7 +4,7 @@ I'm a **Computer Science graduate** and aspiring **Java Software Engineer** base
 
 ```java
 class Ivan {
-    String role = "Java Software Engineer";
+    String role = "Java Software Engineer" || "Software Automation Engineer";
     String[] stack = {"Java", "Spring Boot", "React.js", "React Native", "JavaScript", "MySQL", "PostreSQL", "Git", "Docker", "Postman"};
     String focus = "Building clean, scalable, and reliable software";
 }
